@@ -1,18 +1,18 @@
 {
-  "branch": "main",
-  "commit_hash": "a7f9fd848f6eae30073a0a08760656da3ff6a94f",
+  "branch": "exclude-isolates",
+  "commit_hash": "ff970904c07541d351a55c008f0e83587982ca87",
   "uncommitted_changes": false,
-  "timestamp": "2026-09-17 16:32:22 BST",
-  "config_md5": "8789622e622bd05ca97ef3bf560b556a",
+  "timestamp": "2026-12-10 22:40:55 GMT",
+  "config_md5": "ca886ef29ceefc361fe710b2aaabe046",
   "reference": {
     "path": "/syn/samt123/databases/flu-alignments/references/H1pdm09/HA.gb",
     "md5": "c98e9dd1b1758b86a2f8f0af7566e304",
     "id": "CY121680.1",
     "length": 1752
   },
-  "n_sequences": 183384,
-  "latest_submission_date": "2026-09-15",
-  "gene_table_hash": "9c18d5c6adc4a6ea91f92433e352732d",
+  "n_sequences": 192844,
+  "latest_submission_date": "2026-12-10",
+  "gene_table_hash": "7db2564044781dff8e8d2bea34c40081",
   "batches": [
     {
       "batch": "2026-05-12T12-01-22_batch01",
@@ -426,6 +426,20 @@
       "window_end": "2026-09-16",
       "finished_at": "2026-09-16T09:49:07.245280+00:00",
       "n_viruses": 5978
+    },
+    {
+      "batch": "2026-11-10T20-17-41_batch01",
+      "window_start": "2026-09-16",
+      "window_end": "2026-11-10",
+      "finished_at": "2026-11-10T20:25:41.645443+00:00",
+      "n_viruses": 11059
+    },
+    {
+      "batch": "2026-12-10T21-59-57_batch01",
+      "window_start": "2026-11-10",
+      "window_end": "2026-12-10",
+      "finished_at": "2026-12-10T22:06:52.547493+00:00",
+      "n_viruses": 8965
     }
   ]
 }
